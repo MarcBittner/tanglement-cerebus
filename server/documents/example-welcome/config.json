@@ -1,0 +1,7 @@
+
+```json
+{
+  "title": "Welcome Document",
+  "description": "Getting started guide",
+  "allowedEmails": ["*@example.com"]
+}

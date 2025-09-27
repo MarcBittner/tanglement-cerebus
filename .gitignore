@@ -1,0 +1,25 @@
+
+
+# dependencies
+node_modules/
+
+# environment variables
+.env
+.env.local
+
+# logs
+*.log
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# build
+build/
+dist/
+
+# static users (don't commit real users)
+server/static-users.json

@@ -1,0 +1,10 @@
+
+```json
+[
+  {
+    "email": "user@example.com",
+    "name": "Example User",
+    "passwordHash": "replace-with-actual-hash",
+    "picture": ""
+  }
+]
